@@ -1,3 +1,5 @@
+name: article-collator
+
 services:
   miniflux:
     image: miniflux/miniflux:2.3.7

@@ -4,7 +4,11 @@
     "dockerfile": "Dockerfile"
   },
   "features": {
-    "ghcr.io/devcontainers/features/github-cli:1": {}
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {
+      // Moby packages are not available on the base image's Debian trixie
+      "moby": false
+    }
   },
   "containerEnv": {
     "UV_PYTHON_DOWNLOADS": "never"
